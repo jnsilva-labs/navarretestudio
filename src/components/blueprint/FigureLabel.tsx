@@ -41,7 +41,7 @@ export default function FigureLabel({
 
   return (
     <div
-      className={`absolute ${positionClasses[position]} z-10 ${className}`}
+      className={`absolute ${positionClasses[position]} z-10 hidden sm:block ${className}`}
       aria-label={`Figure ${number}${caption ? `: ${caption}` : ""}`}
     >
       <div
